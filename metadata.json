@@ -1,0 +1,6 @@
+{
+  "name": "أكاديمية أيمن — منصة الكورسات المدفوعة",
+  "description": "منصة احترافية لنشر وإدارة الكورسات المدفوعة والفيديوهات التعليمية مع بوابة دخول برقم الآي دي ولوحة تحكم سرية للمدير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
